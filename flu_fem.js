@@ -145,7 +145,7 @@ const COMPS_FEMININO = [
 ];
 
 const posicoesCompeticao = {
-  "todos": "11º",
+  "todos": "FIM DE TEMPORADA",
   "brasileiro_fem": "11º",
   "copas_fem": "Eliminada nas Quartas",
   // "estadual_fem": "-",
