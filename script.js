@@ -110,7 +110,7 @@ const listaAtualizadaDeGames = [
   { id: cryptoId(), category: "masculino", comp: "brasileiro", round: "35ª Rodada", date: "18/11", team1: "sao-paulo", team2: "fluminense", stadium: "MorumBis", time: "19:30", score: "0x1" },
   { id: cryptoId(), category: "masculino", comp: "brasileiro", round: "36ª Rodada", date: "22/11", team1: "fluminense", team2: "mirassol", stadium: "Maracanã", time: "16:00", score: "1x0" },
   { id: cryptoId(), category: "masculino", comp: "brasileiro", round: "37ª Rodada", date: "29/11", team1: "fluminense", team2: "cruzeiro", stadium: "Maracanã", time: "16:00", score: "0x1" },
-  { id: cryptoId(), category: "masculino", comp: "brasileiro", round: "38ª Rodada", date: "02/12", team1: "bragantino", team2: "fluminense", stadium: "Estádio Municipal Cícero de Souza Marques", time: "21:30", score: "x" },
+  { id: cryptoId(), category: "masculino", comp: "brasileiro", round: "38ª Rodada", date: "02/12", team1: "bragantino", team2: "fluminense", stadium: "Estádio Municipal Cícero de Souza Marques", time: "21:30", score: "2x1" },
 
   // MASCULINO — LIBERTADORES
   { id: cryptoId(), category: "masculino", comp: "libertadores", round: "Fase de Grupos- Grupo C", round: "1ª Rodada", date: "07/04", team1: "la-guardia", team2: "fluminense", stadium: "Estadio Olímpico de la UCV", time: "19:00", score: "0 x 0" },
@@ -213,7 +213,7 @@ const mandos = [
 ];
 
 const posicoesCompeticao = {
-  "todos": "4º",
+  "todos": "Fim de Temporada",
   "brasileiro": "4º",
   "libertadores": "Eliminado na Semifinal",
   "copadobrasil": "Caiu nas Oitavas ",

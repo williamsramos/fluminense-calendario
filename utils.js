@@ -82,59 +82,98 @@ const LocalStorage = {
 
 // 📊 Matriz com os dados atualizados da classificação da Serie A - 2026
 const dadosClassificacao = [
-  { pos: 1, clube: "Flamengo", slug: "flamengo", pts: 81, pj: 37, vit: 24, e: 9, der: 4, gm: 76, gc: 33, sg: 43, ultimas: ["V", "V", "V", "E", "E"], proximo: "chapecoense", status: ["campeao", "libertadores_fase_grupos"] },
-  { pos: 2, clube: "Palmeiras", slug: "palmeiras", pts: 74, pj: 37, vit: 21, e: 11, der: 5, gm: 64, gc: 29, sg: 35, ultimas: ["V", "E", "V", "D", "D"], proximo: "coritiba", status: "libertadores_fase_grupos" },
-  { pos: 3, clube: "Cruzeiro", slug: "cruzeiro", pts: 69, pj: 37, vit: 21, e: 6, der: 10, gm: 60, gc: 50, sg: 10, ultimas: ["V", "V", "V", "V", "V"], proximo: "internacional", status: "libertadores_fase_grupos" },
-  { pos: 4, clube: "Fluminense", slug: "fluminense", pts: 63, pj: 37, vit: 18, e: 9, der: 10, gm: 57, gc: 43, sg: 14, ultimas: ["V", "V", "V", "V", "D"], proximo: "bragantino", status: "libertadores_fase_grupos" },
-  { pos: 5, clube: "Athletico-PR", slug: "athletico-pr", pts: 57, pj: 37, vit: 16, e: 9, der: 12, gm: 56, gc: 50, sg: 6, ultimas: ["D", "D", "D", "V", "D"], proximo: "sao-paulo", status: "pre_libertadores" },
-  { pos: 6, clube: "Bahia", slug: "bahia", pts: 57, pj: 37, vit: 15, e: 12, der: 10, gm: 52, gc: 47, sg: 5, ultimas: ["V", "D", "E", "D", "V"], proximo: "atletico-mg", status: "sul_americana" },
-  { pos: 7, clube: "Santos", slug: "santos", pts: 53, pj: 37, vit: 14, e: 11, der: 12, gm: 54, gc: 53, sg: 1, ultimas: ["E", "D", "V", "D", "V"], proximo: "botafogo", status: "sul_americana" },
-  { pos: 8, clube: "Atlético-MG", slug: "atletico-mg", pts: 52, pj: 37, vit: 14, e: 10, der: 13, gm: 45, gc: 43, sg: 2, ultimas: ["D", "D", "E", "E", "D"], proximo: "bahia", status: "sul_americana" },
-  { pos: 9, clube: "Bragantino", slug: "bragantino", pts: 50, pj: 37, vit: 14, e: 8, der: 15, gm: 46, gc: 42, sg: 4, ultimas: ["V", "V", "D", "V", "D"], proximo: "fluminense", status: "sul_americana" },
-  { pos: 10, clube: "Vasco da Gama", slug: "vasco", pts: 50, pj: 37, vit: 14, e: 8, der: 15, gm: 49, gc: 52, sg: -3, ultimas: ["V", "V", "V", "D", "V"], proximo: "vitoria", status: "sul_americana" },
-  { pos: 11, clube: "São Paulo", slug: "sao-paulo", pts: 48, pj: 37, vit: 13, e: 9, der: 15, gm: 43, gc: 42, sg: 1, ultimas: ["D", "E", "D", "E", "V"], proximo: "athletico-pr", status: "sul_americana" },
-  { pos: 12, clube: "Coritiba", slug: "coritiba", pts: 46, pj: 37, vit: 12, e: 10, der: 15, gm: 43, gc: 54, sg: -11, ultimas: ["V", "D", "D", "V", "E"], proximo: "palmeiras", status: "neutro" },
-  { pos: 13, clube: "Vitória", slug: "vitoria", pts: 44, pj: 37, vit: 12, e: 8, der: 17, gm: 44, gc: 57, sg: -13, ultimas: ["D", "D", "V", "V", "D"], proximo: "vasco", status: "neutro" },
-  { pos: 14, clube: "Corinthians", slug: "corinthians", pts: 44, pj: 37, vit: 11, e: 11, der: 15, gm: 44, gc: 44, sg: 0, ultimas: ["V", "E", "V", "E", "V"], proximo: "remo", status: "neutro" },
-  { pos: 15, clube: "Mirassol", slug: "mirassol", pts: 44, pj: 37, vit: 11, e: 11, der: 15, gm: 42, gc: 49, sg: -7, ultimas: ["V", "V", "E", "D", "V"], proximo: "gremio", status: "neutro" },
-  { pos: 16, clube: "Botafogo", slug: "botafogo", pts: 43, pj: 37, vit: 11, e: 10, der: 16, gm: 48, gc: 60, sg: -12, ultimas: ["D", "V", "D", "E", "D"], proximo: "santos", status: "neutro" },
-  { pos: 17, clube: "Internacional", slug: "internacional", pts: 41, pj: 37, vit: 10, e: 11, der: 16, gm: 42, gc: 49, sg: -7, ultimas: ["D", "V", "D", "D", "V"], proximo: "cruzeiro", status: "rebaixamento" },
-  { pos: 18, clube: "Grêmio", slug: "gremio", pts: 41, pj: 37, vit: 10, e: 11, der: 16, gm: 41, gc: 50, sg: -9, ultimas: ["V", "D", "E", "V", "D"], proximo: "mirassol", status: "rebaixamento" },
-  { pos: 19, clube: "Remo", slug: "remo", pts: 32, pj: 37, vit: 7, e: 11, der: 19, gm: 42, gc: 64, sg: -22, ultimas: ["V", "D", "V", "D", "D"], proximo: "corinthians", status: "rebaixamento" },
-  { pos: 20, clube: "Chapecoense", slug: "chapecoense", pts: 24, pj: 37, vit: 5, e: 9, der: 23, gm: 37, gc: 74, sg: -37, ultimas: ["D", "D", "D", "D", "V"], proximo: "flamengo", status: "rebaixamento" }
+  { pos: 1, clube: "Flamengo", slug: "flamengo", pts: 82, pj: 38, vit: 24, e: 10, der: 4, gm: 76, gc: 33, sg: 43, ultimas: ["V", "V", "V", "E", "E"], status: ["campeao", "libertadores_fase_grupos"] },
+  { pos: 2, clube: "Palmeiras", slug: "palmeiras", pts: 75, pj: 38, vit: 21, e: 12, der: 5, gm: 65, gc: 30, sg: 35, ultimas: ["V", "E", "V", "D", "E"], status: "libertadores_fase_grupos" },
+  { pos: 3, clube: "Cruzeiro", slug: "cruzeiro", pts: 72, pj: 38, vit: 22, e: 6, der: 10, gm: 63, gc: 52, sg: 11, ultimas: ["V", "V", "V", "V", "V"], status: "libertadores_fase_grupos" },
+  { pos: 4, clube: "Fluminense", slug: "fluminense", pts: 63, pj: 38, vit: 18, e: 9, der: 11, gm: 58, gc: 45, sg: 13, ultimas: ["V", "V", "V", "D", "D"], status: "libertadores_fase_grupos" },
+  { pos: 5, clube: "Bahia", slug: "bahia", pts: 60, pj: 38, vit: 16, e: 12, der: 10, gm: 54, gc: 48, sg: 6, ultimas: ["D", "E", "D", "V", "V"], status: "libertadores_fase_grupos" },
+  { pos: 6, clube: "Athletico-PR", slug: "athletico-pr", pts: 58, pj: 38, vit: 16, e: 10, der: 12, gm: 57, gc: 51, sg: 6, ultimas: ["D", "D", "V", "D", "E"], status: "pre_libertadores" },
+  { pos: 7, clube: "Santos", slug: "santos", pts: 56, pj: 38, vit: 15, e: 11, der: 12, gm: 58, gc: 53, sg: 5, ultimas: ["D", "V", "D", "V", "V"], status: "pre_libertadores" },
+  { pos: 8, clube: "Bragantino", slug: "bragantino", pts: 53, pj: 38, vit: 15, e: 8, der: 15, gm: 48, gc: 43, sg: 5, ultimas: ["V", "D", "V", "D", "V"], status: "sul_americana" },
+  { pos: 9, clube: "Vasco da Gama", slug: "vasco", pts: 53, pj: 38, vit: 15, e: 8, der: 15, gm: 52, gc: 52, sg: 0, ultimas: ["V", "V", "D", "V", "V"], status: "sul_americana" },
+  { pos: 10, clube: "Atlético-MG", slug: "atletico-mg", pts: 52, pj: 38, vit: 14, e: 10, der: 14, gm: 46, gc: 45, sg: 1, ultimas: ["D", "E", "E", "D", "D"], status: "sul_americana" },
+  { pos: 11, clube: "São Paulo", slug: "sao-paulo", pts: 49, pj: 38, vit: 13, e: 10, der: 15, gm: 44, gc: 43, sg: 1, ultimas: ["E", "D", "E", "V", "E"], status: "sul_americana" },
+  { pos: 12, clube: "Corinthians", slug: "corinthians", pts: 47, pj: 38, vit: 12, e: 11, der: 15, gm: 47, gc: 44, sg: 3, ultimas: ["E", "V", "E", "V", "V"], status: "sul_americana" },
+  { pos: 13, clube: "Coritiba", slug: "coritiba", pts: 47, pj: 38, vit: 12, e: 11, der: 15, gm: 44, gc: 55, sg: -11, ultimas: ["D", "D", "V", "E", "E"], status: "sul_americana" },
+  { pos: 14, clube: "Vitória", slug: "vitoria", pts: 44, pj: 38, vit: 12, e: 8, der: 18, gm: 44, gc: 60, sg: -16, ultimas: ["D", "V", "V", "D", "D"], status: "neutro" },
+  { pos: 15, clube: "Mirassol", slug: "mirassol", pts: 44, pj: 38, vit: 11, e: 11, der: 16, gm: 42, gc: 50, sg: -8, ultimas: ["V", "E", "D", "V", "D"], status: "neutro" },
+  { pos: 16, clube: "Grêmio", slug: "gremio", pts: 44, pj: 38, vit: 11, e: 11, der: 16, gm: 42, gc: 50, sg: -8, ultimas: ["D", "E", "V", "D", "V"], status: "neutro" },
+  { pos: 17, clube: "Botafogo", slug: "botafogo", pts: 43, pj: 38, vit: 11, e: 10, der: 17, gm: 48, gc: 64, sg: -16, ultimas: ["V", "D", "E", "D", "D"], status: "rebaixamento" },
+  { pos: 18, clube: "Internacional", slug: "internacional", pts: 41, pj: 38, vit: 10, e: 11, der: 17, gm: 44, gc: 52, sg: -8, ultimas: ["V", "D", "D", "V", "D"], status: "rebaixamento" },
+  { pos: 19, clube: "Remo", slug: "remo", pts: 32, pj: 38, vit: 7, e: 11, der: 20, gm: 42, gc: 67, sg: -25, ultimas: ["D", "V", "D", "D", "D"], status: "rebaixamento" },
+  { pos: 20, clube: "Chapecoense", slug: "chapecoense", pts: 25, pj: 38, vit: 5, e: 10, der: 23, gm: 37, gc: 74, sg: -37, ultimas: ["D", "D", "D", "V", "E"], status: "rebaixamento" }
 ];
-
 
 // ===== ZONAS (fonte única de cores e textos: tabela, filtros e legenda) =====
 const legendaQualificacaoRebaixamento = {
-libertadores_fase_grupos: { label: "1º - 4º: Libertadores (G4)", cor: "#234bc5" },
-pre_libertadores: { label: "5º - 6º: Pré-Libertadores", cor: "#447eff" },
-sul_americana: { label: "7º - 11º: Sul-Americana", cor: "#358856" },
-neutro: { label: "12º - 16º: Neutro", cor: "#64748b" },
-rebaixamento: { label: "17º - 20º: Rebaixamento", cor: "#d93829" }
+  campeao:                  { label: "1º: Campeão",                cor: "#FFD700" },
+  libertadores_fase_grupos: { label: "1º - 5º: Libertadores (G5)", cor: "#234bc5" },
+  pre_libertadores:         { label: "6º - 7º: Pré-Libertadores",  cor: "#447eff" },
+  sul_americana:            { label: "8º - 13º: Sul-Americana",    cor: "#358856" },
+  neutro:                   { label: "14º - 16º: Neutro",          cor: "#64748b" },
+  rebaixamento:             { label: "17º - 20º: Rebaixamento",    cor: "#d93829" }
 };
 
-// Clubes já rebaixados matematicamente (mostram "R" na tabela e na legenda)
-const clubesRebaixados = ["chapecoense"];
+// Clubes por zona / destaque (use sempre o "slug" do time)
+const clubesCampeao    = ["flamengo"];
+const clubesLiberta    = ["flamengo", "palmeiras", "cruzeiro", "fluminense", "bahia"];
+const clubesPreLiberta = ["athletico-pr", "santos"];
+const clubesSula       = ["bragantino", "vasco", "atletico-mg", "corinthians", "sao-paulo", "coritiba"];
+const clubesNeutro     = ["vitoria", "mirassol", "gremio"];
+const clubesRebaixados = ["botafogo", "internacional", "remo", "chapecoense"];
+
+// Sigla, nome e cores de cada zona (a ordem define quem tem prioridade)
+const zonasSiglas = [
+  { lista: clubesCampeao,    sigla: "👑",     nome: "Campeão",          cor: "#FFD700", texto: "#FFD700" },
+  { lista: clubesLiberta,    sigla: "Lib",    nome: "Libertadores",     cor: "#234bc5", texto: "#9db8ff" },
+  { lista: clubesPreLiberta, sigla: "PreLib", nome: "Pré Libertadores", cor: "#447eff", texto: "#b3caff" },
+  { lista: clubesSula,       sigla: "Sula",   nome: "Sulamericana",     cor: "#358856", texto: "#86dca7" },
+  { lista: clubesNeutro,     sigla: "Neu",    nome: "Neutro",           cor: "#64748b", texto: "#cbd5e1" },
+  { lista: clubesRebaixados, sigla: "R",      nome: "Rebaixado",        cor: "#d93829", texto: "#ff6b5e" }
+];
+
+// Selos que aparecem na frente do time (um para cada lista em que ele estiver)
+function badgeZona(slug) {
+  return zonasSiglas
+    .filter(z => z.lista.includes(slug))
+    .map(z => `<span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded border" style="border-color:${z.cor}; background:${z.cor}33; color:${z.texto}" title="${z.nome}">${z.sigla}</span>`)
+    .join("");
+}
 
 // Define a zona pela POSIÇÃO atual (o simulador reordena a tabela)
 function statusPorPosicao(pos) {
-  if (pos <= 4) return "libertadores_fase_grupos";
-  if (pos <= 6) return "pre_libertadores";
-  if (pos <= 11) return "sul_americana";
+  if (pos <= 1) return "campeao";
+  if (pos <= 5) return "libertadores_fase_grupos";
+  if (pos <= 7) return "pre_libertadores";
+  if (pos <= 13) return "sul_americana";
   if (pos <= 16) return "neutro";
   return "rebaixamento";
 }
+
+function temStatus(time, statusAlvo) {
+  if (Array.isArray(time.status)) {
+    return time.status.includes(statusAlvo);
+  }
+  return time.status === statusAlvo;
+}
+
+// Todos que vão para a Libertadores (fase de grupos ou pré)
+const timesLibertadores = dadosClassificacao.filter(
+  (time) =>
+    temStatus(time, "libertadores_fase_grupos") ||
+    temStatus(time, "pre_libertadores")
+);
 
 // ===== FILTROS POR ZONA =====
 let filtroClassificacao = "todos";
 let ultimosDadosClassificacao = dadosClassificacao;
 
 const filtrosClassificacao = [
-  { id: "libertadores_fase_grupos", label: "Libertadores - G4", faixa: "1º ao 4º" },
-  { id: "pre_libertadores",         label: "Pré-Libertadores",  faixa: "5º e 6º" },
-  { id: "sul_americana",            label: "Sul-Americana",     faixa: "7º ao 11º" },
-  { id: "neutro",                   label: "Neutro",            faixa: "12º ao 16º" },
+  { id: "campeao",                  label: "👑",                faixa: "1º" },
+  { id: "libertadores_fase_grupos", label: "Libertadores - G5", faixa: "1º ao 5º" },
+  { id: "pre_libertadores",         label: "Pré-Libertadores",  faixa: "6º e 7º" },
+  { id: "sul_americana",            label: "Sul-Americana",     faixa: "8º ao 13º" },
+  { id: "neutro",                   label: "Neutro",            faixa: "14º ao 16º" },
   { id: "rebaixamento",             label: "Rebaixamento",      faixa: "17º ao 20º" },
   { id: "todos",                    label: "Ver tudo",          faixa: "" }
 ];
@@ -201,6 +240,14 @@ function getTeam(slug) {
   return { name, logo };
 }
 
+// O filtro "Libertadores" inclui o campeão (1º ao 5º)
+function pertenceAoFiltro(pos, filtro) {
+  if (filtro === "todos") return true;
+  const status = statusPorPosicao(pos);
+  if (filtro === "libertadores_fase_grupos") return status === "campeao" || status === "libertadores_fase_grupos";
+  return status === filtro;
+}
+
 function renderizarTabelaClassificacao(dados = dadosClassificacao) {
   const tbody = document.getElementById("tabela-corpo");
   if (!tbody) return;
@@ -208,14 +255,12 @@ function renderizarTabelaClassificacao(dados = dadosClassificacao) {
   ultimosDadosClassificacao = dados;
   tbody.innerHTML = "";
 
-  const visiveis = filtroClassificacao === "todos"
-    ? dados
-    : dados.filter(i => statusPorPosicao(i.pos) === filtroClassificacao);
+  const visiveis = dados.filter(i => pertenceAoFiltro(i.pos, filtroClassificacao));
 
   visiveis.forEach((item) => {
     const isfluminense = item.slug === "fluminense";
     const teamData = getTeam(item.slug);
-    const proximoData = getTeam(item.proximo || "");
+    const proximoData = item.proximo ? getTeam(item.proximo) : null;
 
     const status = statusPorPosicao(item.pos);
     const cor = legendaQualificacaoRebaixamento[status].cor;
@@ -245,13 +290,20 @@ function renderizarTabelaClassificacao(dados = dadosClassificacao) {
     else if (item.sg < 0) sgClass += "text-rose-400 font-medium";
     else sgClass += "text-slate-400";
 
+    const proximoHTML = proximoData
+      ? `<div class="flex items-center justify-center gap-1.5" title="Próximo jogo contra ${proximoData.name}">
+          <img src="${proximoData.logo}" alt="Escudo do ${proximoData.name}" class="w-5 h-5 object-contain" onerror="this.onerror=null; this.src='img/default.png';">
+          <span class="text-xs text-slate-300 hidden md:inline">${proximoData.name}</span>
+        </div>`
+      : `<span class="text-slate-500">—</span>`;
+
     const tr = document.createElement("tr");
     tr.className = trClasses.trim();
 
-tr.innerHTML = `
-<td class="py-3 px-4"><span class="${posBadgeClass}" style="${posBadgeStyle}">${item.pos}º</span></td>
-<td class="py-3 px-4 flex items-center gap-2.5 font-medium text-slate-200">
-${clubesRebaixados.includes(item.slug) ? '<span class="text-[10px] font-extrabold px-1.5 py-0.5 rounded border border-[#d93829] bg-[#d93829]/20 text-[#ff6b5e]" title="Rebaixado">R</span>' : ''}
+    tr.innerHTML = `
+      <td class="py-3 px-4"><span class="${posBadgeClass}" style="${posBadgeStyle}">${item.pos}º</span></td>
+      <td class="py-3 px-4 flex items-center gap-2.5 font-medium text-slate-200">
+        ${badgeZona(item.slug)}
         <img src="${teamData.logo}" alt="Escudo do ${item.clube}" class="w-6 h-6 object-contain shrink-0 drop-shadow" onerror="this.onerror=null; this.src='img/default.png';">
         <span class="${isfluminense ? 'text-white font-black tracking-wide' : ''}">${item.clube}</span>
         ${isfluminense ? '<span class="ml-1 text-[10px] bg-gold/20 text-gold border border-gold/40 px-1.5 py-0.5 rounded font-extrabold uppercase tracking-wider">tricolor</span>' : ''}
@@ -268,10 +320,7 @@ ${clubesRebaixados.includes(item.slug) ? '<span class="text-[10px] font-extrabol
         <div class="flex items-center justify-center gap-1">${ultimosHTML}</div>
       </td>
       <td class="py-3 px-3 text-center">
-        <div class="flex items-center justify-center gap-1.5" title="Próximo jogo contra ${proximoData.name}">
-          <img src="${proximoData.logo}" alt="Escudo do ${proximoData.name}" class="w-5 h-5 object-contain" onerror="this.onerror=null; this.src='img/default.png';">
-          <span class="text-xs text-slate-300 hidden md:inline">${proximoData.name}</span>
-        </div>
+        ${proximoHTML}
       </td>
     `;
 
@@ -284,26 +333,46 @@ ${clubesRebaixados.includes(item.slug) ? '<span class="text-[10px] font-extrabol
 }
 
 function renderizarLegendaClassificacao() {
-const containerTabela = document.getElementById("tabela-corpo")?.closest('.overflow-x-auto') || document.getElementById("tabela-corpo")?.parentElement;
+  const containerTabela = document.getElementById("tabela-corpo")?.closest('.overflow-x-auto') || document.getElementById("tabela-corpo")?.parentElement;
 
-if (!containerTabela || document.getElementById("legenda-classificacao")) return;
+  if (!containerTabela || document.getElementById("legenda-classificacao")) return;
 
-// Legenda gerada a partir do mesmo objeto que define as cores da tabela
-const itens = Object.values(legendaQualificacaoRebaixamento).map(l => `
-<div class="flex items-center gap-2">
-<span class="w-3.5 h-3.5 rounded inline-block" style="background:${l.cor}"></span>
-<span>${l.label}</span>
-</div>`).join("");
+  const itens = Object.values(legendaQualificacaoRebaixamento).map(l => `
+    <div class="flex items-center gap-2">
+      <span class="w-3.5 h-3.5 rounded inline-block" style="background:${l.cor}"></span>
+      <span>${l.label}</span>
+    </div>`).join("");
 
-const itemRebaixado = clubesRebaixados.length
-? `<div class="flex items-center gap-2"><span class="font-extrabold text-[#ff6b5e]">R</span><span>- Rebaixado</span></div>`
-: "";
+  const itemCampeao = clubesCampeao.length
+    ? `<div class="flex items-center gap-2"><span class="font-extrabold text-[#FFD700]">👑</span><span>- Campeão</span></div>`
+    : "";
 
-const legendaHTML = `
-<div id="legenda-classificacao" class="mt-6 p-4 bg-navy-900 border border-navy-800 rounded-xl flex flex-wrap gap-4 text-xs font-medium justify-between items-center text-slate-300">
-${itens}${itemRebaixado}
-</div>
-`;
+  const itemLiberta = clubesLiberta.length
+    ? `<div class="flex items-center gap-2"><span class="font-extrabold text-[#9db8ff]">Lib</span><span>- Libertadores</span></div>`
+    : "";
+
+  const itemPreLiberta = clubesPreLiberta.length
+    ? `<div class="flex items-center gap-2"><span class="font-extrabold text-[#b3caff]">PreLib</span><span>- Pré Libertadores</span></div>`
+    : "";
+
+  const itemSula = clubesSula.length
+    ? `<div class="flex items-center gap-2"><span class="font-extrabold text-[#86dca7]">Sula</span><span>- Sulamericana</span></div>`
+    : "";
+
+  const itemNeutro = clubesNeutro.length
+    ? `<div class="flex items-center gap-2"><span class="font-extrabold text-[#cbd5e1]">Neu</span><span>- Neutro</span></div>`
+    : "";
+
+  const itemRebaixado = clubesRebaixados.length
+    ? `<div class="flex items-center gap-2"><span class="font-extrabold text-[#ff6b5e]">R</span><span>- Rebaixado</span></div>`
+    : "";
+
+  const legendaHTML = `
+    <div id="legenda-classificacao" class="mt-6 p-4 bg-navy-900 border border-navy-800 rounded-xl flex flex-wrap gap-4 text-xs font-medium justify-between items-center text-slate-300">
+      ${itens}${itemCampeao}${itemLiberta}${itemPreLiberta}${itemSula}${itemNeutro}${itemRebaixado}
+    </div>
+  `;
+
   containerTabela.insertAdjacentHTML('afterend', legendaHTML);
 }
 
@@ -334,7 +403,6 @@ function atualizarRodadaTabela(numeroRodada) {
   const tabelaAtual = LocalStorage.get("tabela_classificacao", dadosClassificacao);
   renderizarTabelaClassificacao(tabelaAtual);
 }
-
 
 // ===== CALENDÁRIO COMPLETO DAS RODADAS =====
 const calendarioRodadas = [
